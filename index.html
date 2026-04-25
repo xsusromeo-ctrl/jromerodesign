@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jesus Romero | Fashion Designer, Luxury Retail Executive & Creative Director</title>
+  <meta name="description" content="Executive portfolio for Jesus Romero, fashion designer, luxury retail leader, stylist, veteran, and creator based in the San Francisco Bay Area." />
+  <style>
+    :root{
+      --black:#070707;
+      --charcoal:#171717;
+      --ink:#24211f;
+      --cream:#f7f0e4;
+      --ivory:#fffaf1;
+      --champagne:#d9b76f;
+      --gold:#b88a32;
+      --smoke:#8e8479;
+      --line:rgba(185,138,50,.28);
+      --rose:#b76e79;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--black);color:var(--ivory);font-family:Inter,Arial,Helvetica,sans-serif;line-height:1.55}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1180px,calc(100% - 44px));margin:0 auto}
+    header{position:sticky;top:0;z-index:50;background:rgba(7,7,7,.72);backdrop-filter:blur(18px);border-bottom:1px solid rgba(217,183,111,.22)}
+    nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .brand{font-family:Georgia,serif;font-size:24px;letter-spacing:.08em;text-transform:uppercase;color:var(--champagne)}
+    .navlinks{display:flex;gap:22px;font-size:12px;text-transform:uppercase;letter-spacing:.14em;color:#ddd4c7}
+    .hero{min-height:88vh;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:72px 0 64px;position:relative}
+    .hero:before{content:"";position:absolute;inset:10% -8% auto auto;width:520px;height:520px;background:radial-gradient(circle,rgba(217,183,111,.28),transparent 62%);filter:blur(8px);pointer-events:none}
+    .eyebrow{text-transform:uppercase;letter-spacing:.28em;font-size:12px;color:var(--champagne);font-weight:800;margin-bottom:20px}
+    h1{font-family:Georgia,serif;font-size:clamp(48px,8vw,104px);line-height:.88;letter-spacing:-.055em;margin:0 0 24px;color:#fff7e8}
+    .lead{font-size:21px;max-width:730px;color:#e4d8c7;margin:0}
+    .hero-copy strong{color:var(--champagne)}
+    .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 21px;border-radius:999px;border:1px solid var(--champagne);font-weight:900;letter-spacing:.07em;text-transform:uppercase;font-size:12px;background:var(--champagne);color:#15110a;box-shadow:0 14px 34px rgba(184,138,50,.25)}
+    .btn.alt{background:transparent;color:var(--champagne);box-shadow:none}
+    .btn.dark{background:#111;color:#fff;border-color:#111}
+    .portrait-card{background:linear-gradient(145deg,#161616,#0b0b0b 55%,#261f14);border:1px solid var(--line);border-radius:34px;padding:28px;box-shadow:0 30px 80px rgba(0,0,0,.5);position:relative;overflow:hidden}
+    .portrait-card:after{content:"JR";position:absolute;right:-12px;bottom:-40px;font-family:Georgia,serif;font-size:190px;line-height:1;color:rgba(217,183,111,.08);letter-spacing:-.15em}
+    .monogram{width:108px;height:108px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--champagne);font-family:Georgia,serif;font-size:40px;color:var(--champagne);margin-bottom:28px;background:rgba(255,255,255,.03)}
+    .profile-name{font-family:Georgia,serif;font-size:42px;line-height:1;margin:0;color:#fff7e8}
+    .profile-title{color:var(--champagne);text-transform:uppercase;letter-spacing:.16em;font-weight:800;font-size:12px;margin:10px 0 22px}
+    .statgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:26px 0 18px;position:relative;z-index:2}
+    .stat{border:1px solid rgba(217,183,111,.2);border-radius:20px;padding:16px;background:rgba(255,255,255,.04)}
+    .stat b{font-size:28px;color:var(--champagne);font-family:Georgia,serif}.stat span{display:block;color:#cabfaa;font-size:13px}
+    section{padding:72px 0;border-top:1px solid rgba(217,183,111,.18)}
+    .light{background:var(--ivory);color:var(--ink)}
+    .light h2,.light h3{color:#15110a}.light .section-kicker{color:var(--gold)}.light .card,.light .item{background:#fff;border-color:#eadfc9;color:var(--ink)}
+    .section-head{display:flex;justify-content:space-between;gap:28px;align-items:end;margin-bottom:30px}
+    .section-kicker{text-transform:uppercase;letter-spacing:.22em;font-size:12px;color:var(--champagne);font-weight:900;margin-bottom:8px}
+    h2{font-family:Georgia,serif;font-size:clamp(34px,5vw,58px);line-height:.95;margin:0;color:#fff7e8;letter-spacing:-.04em}
+    h3{font-size:20px;margin:0 0 8px;color:#fff7e8}.muted{color:#bcb2a4}.light .muted{color:#685f55}.small{font-size:14px}.caps{text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:900;color:var(--champagne)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.grid.two{grid-template-columns:repeat(2,1fr)}
+    .card,.item{border:1px solid var(--line);border-radius:26px;padding:26px;background:rgba(255,255,255,.035)}
+    .item p,.card p{margin:8px 0 0}.timeline{display:grid;gap:16px}.role{display:grid;grid-template-columns:220px 1fr;gap:22px;border-left:1px solid var(--line);padding:0 0 0 22px}.role .dates{color:var(--champagne);font-weight:900}.role h3{margin-top:-2px}
+    .pillrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.pill{border:1px solid rgba(217,183,111,.34);border-radius:999px;padding:9px 13px;font-size:13px;color:#ead9b5;background:rgba(217,183,111,.06)}.light .pill{color:#49351a;background:#fff9ed}
+    .feature{display:grid;grid-template-columns:1fr 1fr;gap:18px}.feature .big{grid-row:span 2;background:linear-gradient(145deg,rgba(217,183,111,.18),rgba(255,255,255,.03))}
+    .market{background:linear-gradient(145deg,#fff6e7,#efe0c3);border-radius:34px;padding:34px;border:1px solid #e5d2ac;box-shadow:0 20px 60px rgba(0,0,0,.08)}
+    .price{font-family:Georgia,serif;font-size:34px;color:#15110a;margin:0 0 10px}.contact-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}.contact-card{padding:22px;border:1px solid var(--line);border-radius:22px;background:rgba(255,255,255,.04)}
+    footer{padding:38px 0 56px;color:#a99e90;border-top:1px solid rgba(217,183,111,.18);font-size:14px}
+    @media(max-width:900px){.hero,.grid,.grid.two,.feature,.contact-grid{grid-template-columns:1fr}.role{grid-template-columns:1fr}.navlinks{display:none}.hero{min-height:auto}.section-head{display:block}.statgrid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap"><nav><a class="brand" href="#top">Jesus Romero</a><div class="navlinks"><a href="#about">About</a><a href="#experience">Experience</a><a href="#portfolio">Portfolio</a><a href="#work">Buy Work</a><a href="#requests">Requests</a><a href="#contact">Contact</a></div></nav></div>
+</header>
+<main id="top">
+  <div class="wrap hero">
+    <div class="hero-copy">
+      <div class="eyebrow">Fashion Designer • Luxury Retail Executive • Creator</div>
+      <h1>Luxury taste. Retail command. Fashion with a point of view.</h1>
+      <p class="lead">Jesus Romero is a Bay Area fashion designer, stylist, creative collaborator, and luxury retail leader with more than a decade of experience translating taste into business results, client loyalty, runway moments, and highly personal design work.</p>
+      <div class="cta"><a class="btn" href="mailto:xsusromeo@gmail.com?subject=Professional Inquiry for Jesus Romero">Hire Jesus</a><a class="btn alt" href="#portfolio">View Portfolio</a><a class="btn alt" href="#requests">Request Custom Work</a></div>
+    </div>
+    <aside class="portrait-card">
+      <div class="monogram">JR</div>
+      <h2 class="profile-name">Jesus Romero</h2>
+      <div class="profile-title">Fashion Designer | Luxury Retail Manager | Veteran</div>
+      <p class="muted">San Francisco Bay Area creative professional available for luxury retail leadership, visual merchandising, styling, design, costume work, runway collaborations, and commissioned fashion projects.</p>
+      <div class="statgrid"><div class="stat"><b>10+</b><span>years in fashion, luxury retail, styling, and design</span></div><div class="stat"><b>2015</b><span>Mercedes-Benz Fashion Week New York presentation</span></div><div class="stat"><b>2</b><span>Hugo Boss leadership roles across SF and Valley Fair</span></div><div class="stat"><b>US</b><span>Army veteran with award-winning leadership discipline</span></div></div>
+      <p class="small"><strong>Email:</strong> <a href="mailto:xsusromeo@gmail.com">xsusromeo@gmail.com</a><br><strong>Phone:</strong> <a href="tel:17039442534">703.944.2534</a><br><strong>Instagram:</strong> <a href="https://www.instagram.com/JesusRomeroFashion" target="_blank" rel="noopener">@JesusRomeroFashion</a></p>
+    </aside>
+  </div>
+
+  <section id="about" class="light"><div class="wrap"><div class="section-head"><div><div class="section-kicker">About Jesus</div><h2>Executive presence with designer instincts.</h2></div><p class="muted" style="max-width:520px">Jesus blends the eye of an artist, the discipline of a veteran, and the operational polish of a luxury retail leader.</p></div>
+    <div class="grid">
+      <div class="card"><h3>Fashion Designer & Stylist</h3><p>Experienced in concept development, illustration, pattern-making, draping, embroidery, hand stitching, machine sewing, knit design, woven design, trend forecasting, and technical sketching.</p></div>
+      <div class="card"><h3>Luxury Retail Leader</h3><p>Built around elevated client experience, team coaching, sales strategy, product storytelling, visual standards, operational accountability, and boutique-level service.</p></div>
+      <div class="card"><h3>Creative Collaborator</h3><p>Available for editorial styling, costume design, runway support, design consulting, private client requests, capsule concepts, and project-based fashion work.</p></div>
+    </div>
+    <div class="pillrow"><span class="pill">Adobe Illustrator</span><span class="pill">Photoshop</span><span class="pill">Gerber</span><span class="pill">NedGraphics</span><span class="pill">Tech Pack</span><span class="pill">Clienteling</span><span class="pill">Visual Merchandising</span><span class="pill">English & Spanish</span></div>
+  </div></section>
+
+  <section id="experience"><div class="wrap"><div class="section-head"><div><div class="section-kicker">Career</div><h2>Luxury leadership, fashion production, and creative execution.</h2></div></div>
+    <div class="timeline">
+      <div class="role"><div class="dates">2023 to 2026</div><div><h3>Store Manager, Hugo Boss</h3><p class="muted">San Jose, Valley Fair Mall</p><p>Led the boutique experience through sales performance, team development, client service, brand presentation, operational rhythm, and high-standard luxury execution.</p></div></div>
+      <div class="role"><div class="dates">2017 to 2023</div><div><h3>Assistant Manager, Hugo Boss</h3><p class="muted">San Francisco</p><p>Advanced from skilled tailor to Assistant Manager, delivering exceptional customer service, overseeing operations, supporting team performance, and maintaining high-quality product execution.</p></div></div>
+      <div class="role"><div class="dates">2017 to 2018</div><div><h3>Fit Specialist, Indochino</h3><p class="muted">San Francisco launch team</p><p>Supported the launch of Indochino’s first San Francisco store through personal fittings, client measurement, alteration guidance, and end-to-end customer experience management.</p></div></div>
+      <div class="role"><div class="dates">2016 to 2017</div><div><h3>Consultant / Designer, House of Francisco</h3><p class="muted">Designer support and private client work</p><p>Contributed to collection completion, dance costume production, custom design, alterations, personal styling, and VIP client shopping services.</p></div></div>
+      <div class="role"><div class="dates">2006 to 2013</div><div><h3>U.S. Army Veteran</h3><p class="muted">Operation Enduring Freedom, Afghanistan</p><p>Served as an infantryman and marksman, earning Commander’s List recognition and building a foundation in leadership, discipline, accountability, and mission-focused execution.</p></div></div>
+    </div>
+  </div></section>
+
+  <section id="portfolio" class="light"><div class="wrap"><div class="section-head"><div><div class="section-kicker">Portfolio</div><h2>Projects, runway, styling, and creative direction.</h2></div><a class="btn dark" href="https://www.instagram.com/JesusRomeroFashion" target="_blank" rel="noopener">Open Artist Portfolio</a></div>
+    <div class="feature">
+      <div class="card big"><div class="caps">Runway Work</div><h3>Mercedes-Benz Fashion Week New York</h3><p>Original fashion designs presented during the Fall Collections runway presentation in 2015. A signature career moment demonstrating design vision, production readiness, and runway-level polish.</p><div class="cta"><a class="btn dark" href="https://www.instagram.com/JesusRomeroFashion" target="_blank" rel="noopener">View Runway Work</a></div></div>
+      <div class="card"><div class="caps">Film</div><h3>Around the Bend</h3><p>Costume designer for the 2016 film by Phorrest Phunk Pictures.</p><a class="small" href="mailto:xsusromeo@gmail.com?subject=Inquiry About Around the Bend Costume Work">Request project details →</a></div>
+      <div class="card"><div class="caps">Theatre</div><h3>Romeo and Juliet</h3><p>Costume design assistant for Marin Shakespeare Company’s 2014 production.</p><a class="small" href="mailto:xsusromeo@gmail.com?subject=Inquiry About Theatre Costume Work">Request theatre portfolio →</a></div>
+      <div class="card"><div class="caps">Collaboration</div><h3>Re-Collection</h3><p>Design consultant and collaborator for a 2019 fashion project.</p><a class="small" href="mailto:xsusromeo@gmail.com?subject=Inquiry About Re-Collection">Request collaboration details →</a></div>
+      <div class="card"><div class="caps">Social Portfolio</div><h3>Jesus Romero Fashion</h3><p>Follow current fashion work, styling, visual direction, and creative updates.</p><a class="small" href="https://www.instagram.com/JesusRomeroFashion" target="_blank" rel="noopener">Instagram portfolio →</a></div>
+    </div>
+  </div></section>
+
+  <section id="work"><div class="wrap"><div class="section-head"><div><div class="section-kicker">Buy His Work</div><h2>Commissioned fashion, private styling, and one-of-one creative work.</h2></div></div>
+    <div class="grid">
+      <div class="market"><div class="price">Custom Pieces</div><p>One-of-one fashion concepts, special occasion garments, statement pieces, alterations with design direction, and private creative commissions.</p><div class="cta"><a class="btn dark" href="mailto:xsusromeo@gmail.com?subject=Custom Fashion Commission Request">Request a Commission</a></div></div>
+      <div class="market"><div class="price">Styling</div><p>Wardrobe editing, personal shopping, luxury retail styling, event looks, image refreshes, fit guidance, and confidence-building client sessions.</p><div class="cta"><a class="btn dark" href="mailto:xsusromeo@gmail.com?subject=Styling Inquiry for Jesus Romero">Book Styling</a></div></div>
+      <div class="market"><div class="price">Consulting</div><p>Fashion design consultation, collection support, costume design assistance, project styling, visual presentation, and brand experience guidance.</p><div class="cta"><a class="btn dark" href="mailto:xsusromeo@gmail.com?subject=Fashion Consulting Inquiry">Start a Project</a></div></div>
+    </div>
+  </div></section>
+
+  <section id="requests" class="light"><div class="wrap"><div class="section-head"><div><div class="section-kicker">Requests</div><h2>Make the inquiry easy.</h2></div><p class="muted" style="max-width:500px">Use the links below to send a clear request directly to Jesus. Each button opens an email with the right subject line.</p></div>
+    <div class="grid two">
+      <div class="item"><h3>Hiring / Employment Inquiry</h3><p>For luxury retail management, store leadership, styling, visual merchandising, fashion operations, and creative production roles.</p><div class="cta"><a class="btn dark" href="mailto:xsusromeo@gmail.com?subject=Employment Opportunity for Jesus Romero">Send Hiring Inquiry</a></div></div>
+      <div class="item"><h3>Creative Project Request</h3><p>For runway, theatre, film, editorial, costume, styling, design consultation, and custom fashion collaborations.</p><div class="cta"><a class="btn dark" href="mailto:xsusromeo@gmail.com?subject=Creative Project Request for Jesus Romero">Send Project Request</a></div></div>
+    </div>
+  </div></section>
+
+  <section id="contact"><div class="wrap"><div class="section-head"><div><div class="section-kicker">Contact</div><h2>Ready for the next appointment, collaboration, or leadership opportunity.</h2></div></div>
+    <div class="contact-grid">
+      <a class="contact-card" href="mailto:xsusromeo@gmail.com"><div class="caps">Email</div><h3>xsusromeo@gmail.com</h3><p class="muted">Best for hiring, custom requests, portfolio inquiries, and project introductions.</p></a>
+      <a class="contact-card" href="tel:17039442534"><div class="caps">Phone</div><h3>703.944.2534</h3><p class="muted">Direct contact for time-sensitive opportunities.</p></a>
+      <a class="contact-card" href="https://www.instagram.com/JesusRomeroFashion" target="_blank" rel="noopener"><div class="caps">Social Portfolio</div><h3>@JesusRomeroFashion</h3><p class="muted">Artist portfolio, current work, style, and visual presence.</p></a>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap">© 2026 Jesus Romero. Fashion Designer • Luxury Retail Executive • Creator. Built as a professional portfolio and hiring landing page.</div></footer>
+</body>
+</html>
